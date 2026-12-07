@@ -179,6 +179,26 @@
       "decision": "ignore",
       "madeAt": 1796374070808,
       "expiresAt": 1798966059223
+    },
+    "1251594|c8>test-exclude>glob": {
+      "decision": "ignore",
+      "madeAt": 1796667905674,
+      "expiresAt": 1799259897065
+    },
+    "1251643|tar": {
+      "decision": "ignore",
+      "madeAt": 1796667907536,
+      "expiresAt": 1799259897065
+    },
+    "1251785|tar": {
+      "decision": "ignore",
+      "madeAt": 1796667909436,
+      "expiresAt": 1799259897065
+    },
+    "1251786|tar": {
+      "decision": "ignore",
+      "madeAt": 1796667911354,
+      "expiresAt": 1799259897065
     }
   },
   "rules": {},
